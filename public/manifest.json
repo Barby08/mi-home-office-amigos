@@ -1,0 +1,15 @@
+﻿{
+  "name": "Mi Home Office",
+  "short_name": "Home Office",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#132238",
+  "theme_color": "#132238",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
